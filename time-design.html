@@ -434,9 +434,9 @@ body>section:not(.stick):not(.fs){min-height:100vh;display:flex;flex-direction:c
 <div id="bar"></div><nav id="sw" aria-label="Propostas"><a href="#t-bayer" data-t="bayer">Ponto cruz</a><a href="#t-lacada" data-t="lacada">Laçada</a><a href="#t-ninho" data-t="ninho">Ninho</a></nav><div id="swh">← deslize para trocar →</div><div id="act">Ato I · Transformação</div>
 
 <!-- S1 HERO -->
-<section class="full on" data-act="Ato I · Transformação" style="height:100vh" data-note="capitulo">
+<section class="full on" data-act="Ato I · Transformação" style="height:100vh;position:relative;overflow:hidden" data-note="capitulo"><div class="cv-cap" aria-hidden="true" style="position:absolute;right:-4vw;top:50%;transform:translateY(-50%);width:min(54vw,980px);aspect-ratio:16/9;pointer-events:none;z-index:0;-webkit-mask-image:linear-gradient(to right,transparent,#000 36%,#000 80%,transparent),linear-gradient(to bottom,transparent,#000 12%,#000 84%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent,#000 36%,#000 80%,transparent),linear-gradient(to bottom,transparent,#000 12%,#000 84%,transparent);mask-composite:intersect"><video id="baya-capitulo" muted loop playsinline autoplay preload="auto" style="width:100%;height:100%;object-fit:contain;display:block" src="time-capitulo.mp4"></video></div>
   
-  <div style="position:relative">
+  <div style="position:relative;z-index:1;max-width:50vw;margin-right:auto">
     <p class="mono rv on" style="margin-bottom:32px">Uma nova fase do nosso Design System</p>
     <h1 class="big words on"><span class="w"><span style="--i:0">Estamos</span></span> <span class="w"><span style="--i:1">construindo</span></span> <span class="w"><span style="--i:2">um</span></span> <span style="white-space:nowrap"><span class="w"><span style="--i:3">novo</span></span> <span class="w"><span style="--i:4">capítulo.</span></span></span></h1>
   </div>
@@ -1551,5 +1551,5 @@ function loop(now){if(!vis){raf=0;return;}T+=Math.max(0,Math.min(.05,(now-last)/
  put(FR[fa],1);put(FR[fb],k);ctx.globalAlpha=1;raf=requestAnimationFrame(loop);}
 function start(){if(FR&&vis&&!raf){last=performance.now();raf=requestAnimationFrame(loop);}}
 E.load().then(function(d){prep(d);start();});
-new IntersectionObserver(function(es){vis=es[0].isIntersecting;start();},{threshold:.05}).observe(sec);})();</script><script>(function(){var v=document.getElementById("baya-cozinha");if(!v)return;var s=v.closest("section");new IntersectionObserver(function(e){if(e[0].isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){});}else v.pause();},{threshold:.05}).observe(s);})();</script></body>
+new IntersectionObserver(function(es){vis=es[0].isIntersecting;start();},{threshold:.05}).observe(sec);})();</script><script>(function(){var v=document.getElementById("baya-capitulo");if(!v)return;var s=v.closest("section");new IntersectionObserver(function(e){if(e[0].isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){});}else v.pause();},{threshold:.05}).observe(s);})();</script><script>(function(){var v=document.getElementById("baya-cozinha");if(!v)return;var s=v.closest("section");new IntersectionObserver(function(e){if(e[0].isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){});}else v.pause();},{threshold:.05}).observe(s);})();</script></body>
 </html>
